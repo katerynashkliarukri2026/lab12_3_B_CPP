@@ -1,0 +1,10 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+students.dat
+students.dat.idx
+test_students.dat
+test_students.dat.idx
